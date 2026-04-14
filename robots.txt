@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digitalmovementuk.github.io/remind-mental-health-therapies/sitemap.xml
